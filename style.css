@@ -1,0 +1,63 @@
+body {
+  background-color: silver ;
+}
+h1 {
+  color:  pink ;
+  text-decoration: bold  ;
+  text-align: center;
+}
+
+h2 {
+  color: blue ;
+  text-decoration: underline;
+  text-align: left ;
+}
+
+/* The period tells CSS to look for a class attribute, not an HTML tag */
+.alert-box {
+  background-color: pink;
+  color: red;
+  font-weight: bold;
+  border: 2px dashed red;
+}
+
+.box {
+  height:50px;
+  margin: 10px;
+  border: 3px solid black;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+
+.col1 {
+  background-color: #ff99c8;
+}
+
+.col2 {
+  background-color: #fcf6bd;
+}
+
+.col3 {
+  background-color: #d0f4de;
+}
+
+.col4 {
+  background-color: #a9def9;
+}
+.col5 {
+  background-color: #e4c1f9;
+}
+.col6{
+  background-color:#fb6f92;
+}
+
+
+.box-model {
+  background-color: white;
+  width: 50%;
+  border: 10px dashed lightblue;
+  padding: 10px;
+  margin: 20px;
+  text-align:center;
+  
+}
